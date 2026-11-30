@@ -1,156 +1,156 @@
 {
-  "updated_at": "2026-11-26 05:00",
+  "updated_at": "2026-11-30 09:37",
   "period": "30d",
-  "source_latest_ts": "2026-11-25 23:00",
+  "source_latest_ts": "2026-11-29 23:00",
   "totale_vs_fv": {
-    "consumo": 46134,
-    "fotovoltaico": 5043
+    "consumo": 46032,
+    "fotovoltaico": 4432
   },
   "consumo_totale": [
     {
-      "label": "27-29 ott",
-      "value": 4698
+      "label": "31 ott-2 nov",
+      "value": 3279
     },
     {
-      "label": "30 ott-1 nov",
-      "value": 3531
+      "label": "3-5 nov",
+      "value": 5778
     },
     {
-      "label": "2-4 nov",
-      "value": 5085
+      "label": "6-8 nov",
+      "value": 4227
     },
     {
-      "label": "5-7 nov",
-      "value": 4926
+      "label": "9-11 nov",
+      "value": 5601
     },
     {
-      "label": "8-10 nov",
-      "value": 5118
+      "label": "12-14 nov",
+      "value": 4230
     },
     {
-      "label": "11-13 nov",
-      "value": 4917
+      "label": "15-17 nov",
+      "value": 4398
     },
     {
-      "label": "14-16 nov",
-      "value": 3807
+      "label": "18-20 nov",
+      "value": 4842
     },
     {
-      "label": "17-19 nov",
-      "value": 4755
+      "label": "21-23 nov",
+      "value": 3984
     },
     {
-      "label": "20-22 nov",
-      "value": 3759
+      "label": "24-26 nov",
+      "value": 5508
     },
     {
-      "label": "23-25 nov",
-      "value": 5538
+      "label": "27-29 nov",
+      "value": 4185
     }
   ],
   "fotovoltaico_totale": [
     {
-      "label": "27-29 ott",
-      "value": 920
+      "label": "31 ott-2 nov",
+      "value": 589
     },
     {
-      "label": "30 ott-1 nov",
-      "value": 713
+      "label": "3-5 nov",
+      "value": 708
     },
     {
-      "label": "2-4 nov",
-      "value": 583
+      "label": "6-8 nov",
+      "value": 505
     },
     {
-      "label": "5-7 nov",
-      "value": 506
+      "label": "9-11 nov",
+      "value": 382
     },
     {
-      "label": "8-10 nov",
-      "value": 427
+      "label": "12-14 nov",
+      "value": 416
     },
     {
-      "label": "11-13 nov",
-      "value": 418
+      "label": "15-17 nov",
+      "value": 377
     },
     {
-      "label": "14-16 nov",
-      "value": 429
+      "label": "18-20 nov",
+      "value": 281
     },
     {
-      "label": "17-19 nov",
-      "value": 251
+      "label": "21-23 nov",
+      "value": 448
     },
     {
-      "label": "20-22 nov",
-      "value": 430
+      "label": "24-26 nov",
+      "value": 316
     },
     {
-      "label": "23-25 nov",
-      "value": 366
+      "label": "27-29 nov",
+      "value": 410
     }
   ],
   "consumo_parziale": {
     "labels": [
-      "27-29 ott",
-      "30 ott-1 nov",
-      "2-4 nov",
-      "5-7 nov",
-      "8-10 nov",
-      "11-13 nov",
-      "14-16 nov",
-      "17-19 nov",
-      "20-22 nov",
-      "23-25 nov"
+      "31 ott-2 nov",
+      "3-5 nov",
+      "6-8 nov",
+      "9-11 nov",
+      "12-14 nov",
+      "15-17 nov",
+      "18-20 nov",
+      "21-23 nov",
+      "24-26 nov",
+      "27-29 nov"
     ],
     "series": {
       "Consumo Gruppi Frigo": [
-        905,
-        962,
-        1581,
-        1600,
-        1832,
-        1101,
-        1143,
-        1040,
-        1219,
-        1844
+        1018,
+        1850,
+        1471,
+        1745,
+        987,
+        1220,
+        1114,
+        1449,
+        1714,
+        1574
       ],
       "Consumo Mensa": [
-        721,
-        342,
-        626,
-        583,
-        572,
-        735,
-        396,
-        750,
-        355,
-        775
+        222,
+        804,
+        385,
+        758,
+        557,
+        570,
+        724,
+        382,
+        783,
+        362
       ],
       "Ricarica Auto Elettriche": [
-        173,
-        58,
-        150,
-        163,
-        124,
-        185,
-        85,
-        170,
-        99,
-        186
+        4,
+        188,
+        126,
+        168,
+        140,
+        117,
+        233,
+        68,
+        179,
+        96
       ],
       "Consumo Edificio": [
-        2899,
-        2169,
-        2728,
-        2580,
-        2590,
-        2896,
-        2183,
-        2795,
-        2086,
-        2733
+        2035,
+        2936,
+        2245,
+        2930,
+        2546,
+        2491,
+        2771,
+        2085,
+        2832,
+        2153
       ]
     }
   }
