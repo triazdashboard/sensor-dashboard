@@ -1,16 +1,12 @@
 {
-  "updated_at": "2026-12-11 05:00",
+  "updated_at": "2026-12-12 05:00",
   "period": "7d",
-  "source_latest_ts": "2026-12-10 23:00",
+  "source_latest_ts": "2026-12-11 23:00",
   "totale_vs_fv": {
-    "consumo": 13866,
-    "fotovoltaico": 948
+    "consumo": 13497,
+    "fotovoltaico": 925
   },
   "consumo_totale": [
-    {
-      "label": "Ven",
-      "value": 2439
-    },
     {
       "label": "Sab",
       "value": 993
@@ -33,14 +29,14 @@
     },
     {
       "label": "Gio",
-      "value": 2511
+      "value": 2583
+    },
+    {
+      "label": "Ven",
+      "value": 1998
     }
   ],
   "fotovoltaico_totale": [
-    {
-      "label": "Ven",
-      "value": 141
-    },
     {
       "label": "Sab",
       "value": 138
@@ -64,54 +60,58 @@
     {
       "label": "Gio",
       "value": 130
+    },
+    {
+      "label": "Ven",
+      "value": 118
     }
   ],
   "consumo_parziale": {
     "labels": [
-      "Ven",
       "Sab",
       "Dom",
       "Lun",
       "Mar",
       "Mer",
-      "Gio"
+      "Gio",
+      "Ven"
     ],
     "series": {
       "Consumo Gruppi Frigo": [
-        1165,
         232,
         316,
         1012,
         914,
         1549,
-        1281
+        1284,
+        733
       ],
       "Consumo Mensa": [
-        220,
         66,
         65,
         206,
         79,
         244,
-        240
+        246,
+        220
       ],
       "Ricarica Auto Elettriche": [
-        71,
         1,
         2,
         25,
         1,
         87,
-        32
+        32,
+        101
       ],
       "Consumo Edificio": [
-        983,
         694,
         685,
         968,
         734,
         1036,
-        958
+        1021,
+        944
       ]
     }
   }
