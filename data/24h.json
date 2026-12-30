@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-29 20:45",
+  "updated_at": "2026-12-30 05:01",
   "period": "24h",
-  "source_latest_ts": "2026-12-28 23:00",
+  "source_latest_ts": "2026-12-29 23:00",
   "totale_vs_fv": {
-    "consumo": 1965,
-    "fotovoltaico": 128
+    "consumo": 1929,
+    "fotovoltaico": 127
   },
   "consumo_totale": [
     {
       "label": "00",
-      "value": 30
+      "value": 75
     },
     {
       "label": "01",
-      "value": 33
+      "value": 81
     },
     {
       "label": "02",
-      "value": 36
+      "value": 78
     },
     {
       "label": "03",
-      "value": 33
+      "value": 81
     },
     {
       "label": "04",
-      "value": 30
+      "value": 81
     },
     {
       "label": "05",
-      "value": 33
+      "value": 81
     },
     {
       "label": "06",
-      "value": 39
+      "value": 93
     },
     {
       "label": "07",
-      "value": 48
+      "value": 90
     },
     {
       "label": "08",
-      "value": 123
+      "value": 99
     },
     {
       "label": "09",
-      "value": 156
+      "value": 93
     },
     {
       "label": "10",
-      "value": 156
-    },
-    {
-      "label": "11",
-      "value": 147
-    },
-    {
-      "label": "12",
-      "value": 117
-    },
-    {
-      "label": "13",
-      "value": 105
-    },
-    {
-      "label": "14",
-      "value": 108
-    },
-    {
-      "label": "15",
-      "value": 96
-    },
-    {
-      "label": "16",
-      "value": 87
-    },
-    {
-      "label": "17",
-      "value": 87
-    },
-    {
-      "label": "18",
-      "value": 87
-    },
-    {
-      "label": "19",
-      "value": 81
-    },
-    {
-      "label": "20",
-      "value": 87
-    },
-    {
-      "label": "21",
       "value": 84
     },
     {
-      "label": "22",
+      "label": "11",
+      "value": 87
+    },
+    {
+      "label": "12",
       "value": 81
     },
     {
-      "label": "23",
+      "label": "13",
       "value": 81
+    },
+    {
+      "label": "14",
+      "value": 72
+    },
+    {
+      "label": "15",
+      "value": 78
+    },
+    {
+      "label": "16",
+      "value": 72
+    },
+    {
+      "label": "17",
+      "value": 78
+    },
+    {
+      "label": "18",
+      "value": 78
+    },
+    {
+      "label": "19",
+      "value": 75
+    },
+    {
+      "label": "20",
+      "value": 78
+    },
+    {
+      "label": "21",
+      "value": 75
+    },
+    {
+      "label": "22",
+      "value": 69
+    },
+    {
+      "label": "23",
+      "value": 69
     }
   ],
   "fotovoltaico_totale": [
@@ -143,19 +143,19 @@
     },
     {
       "label": "09",
-      "value": 13
+      "value": 12
     },
     {
       "label": "10",
-      "value": 19
+      "value": 22
     },
     {
       "label": "11",
-      "value": 25
+      "value": 19
     },
     {
       "label": "12",
-      "value": 27
+      "value": 33
     },
     {
       "label": "13",
@@ -163,15 +163,15 @@
     },
     {
       "label": "14",
-      "value": 15
+      "value": 11
     },
     {
       "label": "15",
-      "value": 3
+      "value": 7
     },
     {
       "label": "16",
-      "value": 1
+      "value": 0
     },
     {
       "label": "17",
@@ -195,11 +195,11 @@
     },
     {
       "label": "22",
-      "value": 1
+      "value": 0
     },
     {
       "label": "23",
-      "value": 1
+      "value": 0
     }
   ],
   "consumo_parziale": {
@@ -231,58 +231,60 @@
     ],
     "series": {
       "Consumo Gruppi Frigo": [
-        4,
-        3,
-        4,
-        4,
-        3,
-        4,
-        4,
-        7,
-        82,
-        87,
-        88,
-        70,
-        54,
-        51,
-        47,
-        45,
         46,
-        49,
-        49,
+        51,
         45,
         50,
+        50,
+        52,
+        57,
+        54,
+        55,
         47,
-        47,
-        47
+        40,
+        42,
+        39,
+        36,
+        23,
+        43,
+        35,
+        29,
+        49,
+        30,
+        38,
+        36,
+        38,
+        38
       ],
       "Consumo Mensa": [
-        3,
+        2,
+        2,
+        4,
+        2,
         3,
         2,
         3,
         2,
         4,
         2,
-        4,
-        2,
-        4,
-        2,
-        2,
-        3,
-        2,
-        3,
-        3,
-        3,
-        2,
         2,
         3,
         2,
         4,
         2,
-        2
+        3,
+        2,
+        2,
+        4,
+        2,
+        3,
+        2,
+        3,
+        3
       ],
       "Ricarica Auto Elettriche": [
+        0,
+        0,
         0,
         0,
         0,
@@ -291,14 +293,6 @@
         0,
         0,
         0,
-        6,
-        17,
-        18,
-        16,
-        9,
-        9,
-        8,
-        5,
         0,
         0,
         0,
@@ -306,33 +300,39 @@
         0,
         0,
         0,
-        0
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
       ],
       "Consumo Edificio": [
-        23,
         27,
-        30,
-        25,
-        25,
-        25,
+        28,
+        29,
+        29,
+        28,
+        26,
         33,
-        37,
-        33,
-        48,
-        48,
-        59,
-        51,
-        43,
-        50,
-        43,
-        38,
-        36,
-        36,
-        33,
-        35,
-        33,
+        34,
+        40,
+        44,
+        42,
+        42,
+        40,
+        41,
+        47,
         32,
-        32
+        35,
+        47,
+        25,
+        43,
+        37,
+        37,
+        27,
+        27
       ]
     }
   }
